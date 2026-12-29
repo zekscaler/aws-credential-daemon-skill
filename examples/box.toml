@@ -1,0 +1,14 @@
+# Strands Box egress configuration for zero-visibility AI agents
+# Pair with a dedicated agent credential:
+#   creds bootstrap --credential ai-agent aws-idc-sso --start-url https://d-1234567890.awsapps.com/start --sso-region us-west-2 --account-id 123456789012 --role-name AgentRole --identity-type agent
+
+[egress.aws]
+destinations = ["*.amazonaws.com"]
+secret.ref = "credsd://ai-agent"
+
+[egress.github]
+destinations = ["github.com"]
+secret.ref = "credsd://github"
+secret.type = "token"
+secret.placement = "header"
+secret.inject = "always"

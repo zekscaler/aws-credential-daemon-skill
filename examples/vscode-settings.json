@@ -1,0 +1,9 @@
+{
+  "aws.profile": "profile:ai-agent",
+  "terminal.integrated.env.osx": {
+    "AWS_PROFILE": "ai-agent"
+  },
+  "terminal.integrated.env.linux": {
+    "AWS_PROFILE": "ai-agent"
+  }
+}
